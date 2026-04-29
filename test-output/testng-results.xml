@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T19:27:35 IST" name="Default suite" finished-at="2026-04-29T19:27:41 IST" duration-ms="6534">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T19:27:35 IST" name="Default test" finished-at="2026-04-29T19:27:41 IST" duration-ms="6534">
+      <class name="restAssuredTests.DynamicJson">
+        <test-method signature="addBook()[pri:0, instance:restAssuredTests.DynamicJson@c8c12ac]" started-at="2026-04-29T19:27:35 IST" name="addBook" finished-at="2026-04-29T19:27:41 IST" duration-ms="6443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addBook -->
+      </class> <!-- restAssuredTests.DynamicJson -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
